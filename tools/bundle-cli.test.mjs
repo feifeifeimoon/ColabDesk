@@ -97,8 +97,8 @@ describe("isAlreadyBundled", () => {
     writeFileSync(join(dir, "manifest.json"), JSON.stringify(manifest));
   }
 
-  it("pins google-colab-cli 0.8.0", () => {
-    expect(CLI_VERSION).toBe("0.8.0");
+  it("pins google-colab-cli 0.8.1", () => {
+    expect(CLI_VERSION).toBe("0.8.1");
   });
 
   it("returns false when manifest cliVersion lags the pinned CLI_VERSION", () => {
